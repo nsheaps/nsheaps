@@ -110,6 +110,12 @@
           <img src="cards/iac-light.svg" alt="iac" width="400">
         </picture>
       </a>
+  <a href="https://github.com/nsheaps/VoxAgent">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/VoxAgent-dark.svg">
+          <img src="cards/VoxAgent-light.svg" alt="VoxAgent" width="400">
+        </picture>
+      </a>
   <a href="https://github.com/nsheaps/ai-mktpl">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/ai-mktpl-dark.svg">
@@ -126,12 +132,6 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/private-pages-dark.svg">
           <img src="cards/private-pages-light.svg" alt="private-pages" width="400">
-        </picture>
-      </a>
-  <a href="https://github.com/nsheaps/agent-kenny">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-kenny-dark.svg">
-          <img src="cards/agent-kenny-light.svg" alt="agent-kenny" width="400">
         </picture>
       </a>
 </p>
@@ -266,6 +266,12 @@
 ### Other Projects
 
 <p align="center">
+  <a href="https://github.com/nsheaps/VoxAgent">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/VoxAgent-dark.svg">
+          <img src="cards/VoxAgent-light.svg" alt="VoxAgent" width="400">
+        </picture>
+      </a>
   <a href="https://github.com/nsheaps/claude-code-sessions">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/claude-code-sessions-dark.svg">
@@ -390,12 +396,6 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/rise-to-power-dark.svg">
           <img src="cards/rise-to-power-light.svg" alt="rise-to-power" width="400">
-        </picture>
-      </a>
-  <a href="https://github.com/nsheaps/aiMark">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/aiMark-dark.svg">
-          <img src="cards/aiMark-light.svg" alt="aiMark" width="400">
         </picture>
       </a>
 </p>
