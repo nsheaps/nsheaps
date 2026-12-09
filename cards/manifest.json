@@ -19,9 +19,9 @@
     "stars": 5,
     "forks": 0,
     "url": "https://github.com/nsheaps/ai-mktpl",
-    "pushed_at": "2026-12-07T17:58:32Z",
+    "pushed_at": "2026-12-08T21:08:26Z",
     "private": false,
-    "recent_commits": 42
+    "recent_commits": 41
   },
   {
     "name": "claude-code-sessions",
@@ -31,7 +31,7 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/claude-code-sessions",
-    "pushed_at": "2026-12-08T00:06:23Z",
+    "pushed_at": "2026-12-08T12:38:27Z",
     "private": true,
     "recent_commits": 5
   },
@@ -55,21 +55,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/agent-kenny",
-    "pushed_at": "2026-12-08T01:39:54Z",
+    "pushed_at": "2026-12-08T17:51:11Z",
     "private": true,
-    "recent_commits": 31
-  },
-  {
-    "name": ".ai-agent-henry",
-    "full_name": "nsheaps/.ai-agent-henry",
-    "description": "",
-    "language": "Shell",
-    "stars": 0,
-    "forks": 0,
-    "url": "https://github.com/nsheaps/.ai-agent-henry",
-    "pushed_at": "2026-12-08T04:08:54Z",
-    "private": true,
-    "recent_commits": 11
+    "recent_commits": 30
   },
   {
     "name": ".ai-agent-alex",
@@ -79,9 +67,21 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.ai-agent-alex",
-    "pushed_at": "2026-12-08T05:15:27Z",
+    "pushed_at": "2026-12-08T19:34:19Z",
     "private": true,
-    "recent_commits": 8
+    "recent_commits": 9
+  },
+  {
+    "name": ".ai-agent-henry",
+    "full_name": "nsheaps/.ai-agent-henry",
+    "description": "",
+    "language": "Shell",
+    "stars": 0,
+    "forks": 0,
+    "url": "https://github.com/nsheaps/.ai-agent-henry",
+    "pushed_at": "2026-12-08T22:07:41Z",
+    "private": true,
+    "recent_commits": 12
   },
   {
     "name": ".ai-agent-pamela",
@@ -103,9 +103,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/qontacts",
-    "pushed_at": "2026-12-08T03:42:28Z",
+    "pushed_at": "2026-12-08T20:08:08Z",
     "private": true,
-    "recent_commits": 62
+    "recent_commits": 61
   },
   {
     "name": "greasemonkey-scripts",
@@ -115,9 +115,9 @@
     "stars": 1,
     "forks": 0,
     "url": "https://github.com/nsheaps/greasemonkey-scripts",
-    "pushed_at": "2026-12-08T03:02:04Z",
+    "pushed_at": "2026-12-08T13:13:28Z",
     "private": false,
-    "recent_commits": 30
+    "recent_commits": 29
   },
   {
     "name": "tilt",
@@ -139,7 +139,7 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/gs-stack-status",
-    "pushed_at": "2026-12-07T19:45:56Z",
+    "pushed_at": "2026-12-08T15:10:00Z",
     "private": false,
     "recent_commits": 8
   },
@@ -175,9 +175,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/renovate-config",
-    "pushed_at": "2026-12-08T02:38:55Z",
+    "pushed_at": "2026-12-09T05:41:45Z",
     "private": false,
-    "recent_commits": 40
+    "recent_commits": 41
   },
   {
     "name": "cors-proxy",
@@ -199,9 +199,9 @@
     "stars": 0,
     "forks": 1,
     "url": "https://github.com/nsheaps/nsheaps",
-    "pushed_at": "2026-12-07T15:18:08Z",
+    "pushed_at": "2026-12-08T11:48:21Z",
     "private": false,
-    "recent_commits": 70
+    "recent_commits": 71
   },
   {
     "name": "iac",
@@ -211,9 +211,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/iac",
-    "pushed_at": "2026-12-08T00:55:48Z",
+    "pushed_at": "2026-12-09T05:52:46Z",
     "private": true,
-    "recent_commits": 53
+    "recent_commits": 55
   },
   {
     "name": ".org",
@@ -223,9 +223,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.org",
-    "pushed_at": "2026-12-08T03:03:01Z",
+    "pushed_at": "2026-12-09T05:43:06Z",
     "private": true,
-    "recent_commits": 839
+    "recent_commits": 826
   },
   {
     "name": "public-scratch",
@@ -355,9 +355,9 @@
     "stars": 0,
     "forks": 1,
     "url": "https://github.com/nsheaps/.ai-agent-jack",
-    "pushed_at": "2026-12-08T05:27:26Z",
+    "pushed_at": "2026-12-08T16:08:20Z",
     "private": true,
-    "recent_commits": 53
+    "recent_commits": 52
   },
   {
     "name": "private-pages",
@@ -367,9 +367,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/private-pages",
-    "pushed_at": "2026-12-08T01:40:16Z",
+    "pushed_at": "2026-12-08T15:57:46Z",
     "private": false,
-    "recent_commits": 34
+    "recent_commits": 33
   },
   {
     "name": "claude-daemon-setup",
@@ -379,9 +379,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/claude-daemon-setup",
-    "pushed_at": "2026-12-07T23:51:50Z",
+    "pushed_at": "2026-12-08T14:12:33Z",
     "private": false,
-    "recent_commits": 27
+    "recent_commits": 26
   },
   {
     "name": "op-exec",
@@ -391,7 +391,7 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/op-exec",
-    "pushed_at": "2026-12-07T14:04:50Z",
+    "pushed_at": "2026-12-08T21:02:33Z",
     "private": false,
     "recent_commits": 14
   },
@@ -403,7 +403,7 @@
     "stars": 5,
     "forks": 1,
     "url": "https://github.com/nsheaps/homebrew-devsetup",
-    "pushed_at": "2026-12-07T12:42:08Z",
+    "pushed_at": "2026-12-08T10:50:36Z",
     "private": false,
     "recent_commits": 97
   },
@@ -427,9 +427,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/claude-utils",
-    "pushed_at": "2026-12-07T16:59:33Z",
+    "pushed_at": "2026-12-08T19:08:23Z",
     "private": false,
-    "recent_commits": 71
+    "recent_commits": 69
   },
   {
     "name": "git-wt",
@@ -439,7 +439,7 @@
     "stars": 1,
     "forks": 0,
     "url": "https://github.com/nsheaps/git-wt",
-    "pushed_at": "2026-12-07T17:03:12Z",
+    "pushed_at": "2026-12-08T19:52:38Z",
     "private": false,
     "recent_commits": 11
   },
@@ -451,9 +451,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/agents",
-    "pushed_at": "2026-12-08T01:42:40Z",
+    "pushed_at": "2026-12-08T19:56:53Z",
     "private": false,
-    "recent_commits": 49
+    "recent_commits": 53
   },
   {
     "name": "govee-ble-plugs",
@@ -487,9 +487,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/aitkit",
-    "pushed_at": "2026-12-07T11:03:28Z",
+    "pushed_at": "2026-12-09T04:08:16Z",
     "private": true,
-    "recent_commits": 7
+    "recent_commits": 8
   },
   {
     "name": "cept",
@@ -499,7 +499,7 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/cept",
-    "pushed_at": "2026-12-08T01:02:41Z",
+    "pushed_at": "2026-12-08T17:11:17Z",
     "private": false,
     "recent_commits": 5
   },
@@ -511,7 +511,7 @@
     "stars": 1,
     "forks": 0,
     "url": "https://github.com/nsheaps/dotfiles",
-    "pushed_at": "2026-12-08T01:51:27Z",
+    "pushed_at": "2026-12-08T13:02:25Z",
     "private": false,
     "recent_commits": 14
   },
@@ -523,7 +523,7 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.github",
-    "pushed_at": "2026-12-08T01:36:04Z",
+    "pushed_at": "2026-12-08T15:44:05Z",
     "private": true,
     "recent_commits": 14
   },
