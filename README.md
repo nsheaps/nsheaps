@@ -116,16 +116,16 @@
           <img src="cards/iac-light.svg" alt="iac" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/renovate-config">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/renovate-config-dark.svg">
-          <img src="cards/renovate-config-light.svg" alt="renovate-config" width="400">
-        </picture>
-      </a>
   <a href="https://github.com/nsheaps/private-pages">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/private-pages-dark.svg">
           <img src="cards/private-pages-light.svg" alt="private-pages" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/renovate-config">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/renovate-config-dark.svg">
+          <img src="cards/renovate-config-light.svg" alt="renovate-config" width="400">
         </picture>
       </a>
   <a href="https://github.com/nsheaps/ai-mktpl">
@@ -266,6 +266,30 @@
 ### Other Projects
 
 <p align="center">
+  <a href="https://github.com/nsheaps/agent-workspace">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-workspace-dark.svg">
+          <img src="cards/agent-workspace-light.svg" alt="agent-workspace" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/agents">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/agents-dark.svg">
+          <img src="cards/agents-light.svg" alt="agents" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/agent-template">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-template-dark.svg">
+          <img src="cards/agent-template-light.svg" alt="agent-template" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/design-system">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/design-system-dark.svg">
+          <img src="cards/design-system-light.svg" alt="design-system" width="400">
+        </picture>
+      </a>
   <a href="https://github.com/nsheaps/VoxAgent">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/VoxAgent-dark.svg">
@@ -276,12 +300,6 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/claude-code-sessions-dark.svg">
           <img src="cards/claude-code-sessions-light.svg" alt="claude-code-sessions" width="400">
-        </picture>
-      </a>
-  <a href="https://github.com/nsheaps/.ai-old">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/.ai-old-dark.svg">
-          <img src="cards/.ai-old-light.svg" alt=".ai-old" width="400">
         </picture>
       </a>
   <a href="https://github.com/nsheaps/agent-kenny">
@@ -338,12 +356,6 @@
           <img src="cards/.ai-agent-qlod-light.svg" alt=".ai-agent-qlod" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/agent-template">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-template-dark.svg">
-          <img src="cards/agent-template-light.svg" alt="agent-template" width="400">
-        </picture>
-      </a>
   <a href="https://github.com/nsheaps/farish">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/farish-dark.svg">
@@ -374,12 +386,6 @@
           <img src="cards/framework-touchpad-toggle-light.svg" alt="framework-touchpad-toggle" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/agents">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/agents-dark.svg">
-          <img src="cards/agents-light.svg" alt="agents" width="400">
-        </picture>
-      </a>
   <a href="https://github.com/nsheaps/daemon-agent-template">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/daemon-agent-template-dark.svg">
@@ -396,6 +402,12 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/rise-to-power-dark.svg">
           <img src="cards/rise-to-power-light.svg" alt="rise-to-power" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/aiMark">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/aiMark-dark.svg">
+          <img src="cards/aiMark-light.svg" alt="aiMark" width="400">
         </picture>
       </a>
 </p>
