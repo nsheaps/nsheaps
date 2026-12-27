@@ -80,6 +80,12 @@
           <img src="cards/agent-jordan-light.svg" alt="agent-jordan" width="400">
         </picture>
       </a>
+  <a href="https://github.com/nsheaps/agent-workspace">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-workspace-dark.svg">
+          <img src="cards/agent-workspace-light.svg" alt="agent-workspace" width="400">
+        </picture>
+      </a>
   <a href="https://github.com/nsheaps/homebrew-devsetup">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/homebrew-devsetup-dark.svg">
@@ -116,22 +122,16 @@
           <img src="cards/iac-light.svg" alt="iac" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/private-pages">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/private-pages-dark.svg">
-          <img src="cards/private-pages-light.svg" alt="private-pages" width="400">
-        </picture>
-      </a>
   <a href="https://github.com/nsheaps/renovate-config">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/renovate-config-dark.svg">
           <img src="cards/renovate-config-light.svg" alt="renovate-config" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/ai-mktpl">
+  <a href="https://github.com/nsheaps/private-pages">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/ai-mktpl-dark.svg">
-          <img src="cards/ai-mktpl-light.svg" alt="ai-mktpl" width="400">
+          <source media="(prefers-color-scheme: dark)" srcset="cards/private-pages-dark.svg">
+          <img src="cards/private-pages-light.svg" alt="private-pages" width="400">
         </picture>
       </a>
 </p>
@@ -266,6 +266,12 @@
 ### Other Projects
 
 <p align="center">
+  <a href="https://github.com/nsheaps/design-system">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/design-system-dark.svg">
+          <img src="cards/design-system-light.svg" alt="design-system" width="400">
+        </picture>
+      </a>
   <a href="https://github.com/nsheaps/agent-workspace">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/agent-workspace-dark.svg">
@@ -282,12 +288,6 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/agent-template-dark.svg">
           <img src="cards/agent-template-light.svg" alt="agent-template" width="400">
-        </picture>
-      </a>
-  <a href="https://github.com/nsheaps/design-system">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/design-system-dark.svg">
-          <img src="cards/design-system-light.svg" alt="design-system" width="400">
         </picture>
       </a>
   <a href="https://github.com/nsheaps/VoxAgent">
