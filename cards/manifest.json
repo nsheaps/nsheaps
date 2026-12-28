@@ -7,7 +7,7 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/design-system",
-    "pushed_at": "2026-12-26T20:38:41Z",
+    "pushed_at": "2026-12-28T00:57:59Z",
     "private": true,
     "recent_commits": 2
   },
@@ -19,9 +19,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/agent-workspace",
-    "pushed_at": "2026-12-27T05:05:10Z",
+    "pushed_at": "2026-12-28T01:47:23Z",
     "private": true,
-    "recent_commits": 152
+    "recent_commits": 245
   },
   {
     "name": "agents",
@@ -31,9 +31,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/agents",
-    "pushed_at": "2026-12-27T00:32:32Z",
+    "pushed_at": "2026-12-28T01:18:52Z",
     "private": true,
-    "recent_commits": 45
+    "recent_commits": 40
   },
   {
     "name": "agent-template",
@@ -45,7 +45,7 @@
     "url": "https://github.com/nsheaps/agent-template",
     "pushed_at": "2026-12-26T07:03:52Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "VoxAgent",
@@ -67,9 +67,9 @@
     "stars": 5,
     "forks": 0,
     "url": "https://github.com/nsheaps/ai-mktpl",
-    "pushed_at": "2026-12-27T04:16:08Z",
+    "pushed_at": "2026-12-28T04:15:28Z",
     "private": false,
-    "recent_commits": 30
+    "recent_commits": 26
   },
   {
     "name": "claude-code-sessions",
@@ -81,7 +81,7 @@
     "url": "https://github.com/nsheaps/claude-code-sessions",
     "pushed_at": "2026-12-26T23:45:17Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "agent-kenny",
@@ -91,9 +91,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/agent-kenny",
-    "pushed_at": "2026-12-26T22:58:23Z",
+    "pushed_at": "2026-12-28T00:47:13Z",
     "private": true,
-    "recent_commits": 25
+    "recent_commits": 23
   },
   {
     "name": "agent-jordan",
@@ -103,9 +103,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/agent-jordan",
-    "pushed_at": "2026-12-26T23:42:43Z",
+    "pushed_at": "2026-12-27T20:24:37Z",
     "private": true,
-    "recent_commits": 725
+    "recent_commits": 726
   },
   {
     "name": ".ai-agent-henry",
@@ -115,9 +115,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.ai-agent-henry",
-    "pushed_at": "2026-12-26T23:40:56Z",
+    "pushed_at": "2026-12-27T23:47:04Z",
     "private": true,
-    "recent_commits": 9
+    "recent_commits": 8
   },
   {
     "name": ".ai-agent-alex",
@@ -127,9 +127,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.ai-agent-alex",
-    "pushed_at": "2026-12-26T22:56:55Z",
+    "pushed_at": "2026-12-27T20:49:43Z",
     "private": true,
-    "recent_commits": 10
+    "recent_commits": 9
   },
   {
     "name": ".ai-agent-pamela",
@@ -141,7 +141,7 @@
     "url": "https://github.com/nsheaps/.ai-agent-pamela",
     "pushed_at": "2026-11-27T15:55:08Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "qontacts",
@@ -151,9 +151,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/qontacts",
-    "pushed_at": "2026-12-27T04:42:09Z",
+    "pushed_at": "2026-12-28T06:10:10Z",
     "private": true,
-    "recent_commits": 47
+    "recent_commits": 46
   },
   {
     "name": "greasemonkey-scripts",
@@ -163,9 +163,9 @@
     "stars": 1,
     "forks": 0,
     "url": "https://github.com/nsheaps/greasemonkey-scripts",
-    "pushed_at": "2026-12-27T00:53:55Z",
+    "pushed_at": "2026-12-27T06:14:26Z",
     "private": false,
-    "recent_commits": 25
+    "recent_commits": 24
   },
   {
     "name": "tilt",
@@ -177,7 +177,7 @@
     "url": "https://github.com/nsheaps/tilt",
     "pushed_at": "2026-11-27T15:55:02Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "gs-stack-status",
@@ -187,9 +187,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/gs-stack-status",
-    "pushed_at": "2026-12-27T05:54:49Z",
+    "pushed_at": "2026-12-28T04:09:31Z",
     "private": false,
-    "recent_commits": 6
+    "recent_commits": 5
   },
   {
     "name": "github2",
@@ -201,7 +201,7 @@
     "url": "https://github.com/nsheaps/github2",
     "pushed_at": "2026-11-27T15:55:58Z",
     "private": true,
-    "recent_commits": 2
+    "recent_commits": 0
   },
   {
     "name": "agent-orchestrators",
@@ -213,7 +213,7 @@
     "url": "https://github.com/nsheaps/agent-orchestrators",
     "pushed_at": "2026-11-27T15:54:56Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "renovate-config",
@@ -223,9 +223,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/renovate-config",
-    "pushed_at": "2026-12-27T05:08:06Z",
+    "pushed_at": "2026-12-28T01:53:30Z",
     "private": false,
-    "recent_commits": 33
+    "recent_commits": 31
   },
   {
     "name": "cors-proxy",
@@ -237,7 +237,7 @@
     "url": "https://github.com/nsheaps/cors-proxy",
     "pushed_at": "2026-11-30T13:12:16Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "nsheaps",
@@ -247,9 +247,9 @@
     "stars": 0,
     "forks": 1,
     "url": "https://github.com/nsheaps/nsheaps",
-    "pushed_at": "2026-12-26T23:08:27Z",
+    "pushed_at": "2026-12-28T05:51:09Z",
     "private": false,
-    "recent_commits": 48
+    "recent_commits": 42
   },
   {
     "name": "iac",
@@ -259,9 +259,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/iac",
-    "pushed_at": "2026-12-26T15:51:57Z",
+    "pushed_at": "2026-12-28T05:35:25Z",
     "private": true,
-    "recent_commits": 39
+    "recent_commits": 35
   },
   {
     "name": ".org",
@@ -271,9 +271,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.org",
-    "pushed_at": "2026-12-26T15:28:40Z",
+    "pushed_at": "2026-12-28T06:06:37Z",
     "private": true,
-    "recent_commits": 965
+    "recent_commits": 925
   },
   {
     "name": "public-scratch",
@@ -285,7 +285,7 @@
     "url": "https://github.com/nsheaps/public-scratch",
     "pushed_at": "2026-11-27T15:55:17Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "scratch",
@@ -295,9 +295,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/scratch",
-    "pushed_at": "2026-12-25T16:53:11Z",
+    "pushed_at": "2026-12-27T08:25:46Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "claudesh",
@@ -309,7 +309,7 @@
     "url": "https://github.com/nsheaps/claudesh",
     "pushed_at": "2026-11-27T15:55:11Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": ".ai-agent-qlod",
@@ -321,7 +321,7 @@
     "url": "https://github.com/nsheaps/.ai-agent-qlod",
     "pushed_at": "2026-11-27T15:55:09Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "farish",
@@ -331,9 +331,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/farish",
-    "pushed_at": "2026-12-25T19:11:29Z",
+    "pushed_at": "2026-12-27T12:21:46Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "n8n",
@@ -345,7 +345,7 @@
     "url": "https://github.com/nsheaps/n8n",
     "pushed_at": "2026-11-27T15:54:54Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "obsidian-vaults",
@@ -355,9 +355,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/obsidian-vaults",
-    "pushed_at": "2026-12-25T18:24:10Z",
+    "pushed_at": "2026-12-27T10:48:25Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "workspaces",
@@ -367,9 +367,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/workspaces",
-    "pushed_at": "2026-12-25T18:09:17Z",
+    "pushed_at": "2026-12-27T09:08:22Z",
     "private": true,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "brew-meta-formula",
@@ -379,9 +379,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/brew-meta-formula",
-    "pushed_at": "2026-12-25T21:48:53Z",
+    "pushed_at": "2026-12-27T07:57:38Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": ".ai-agent-jack",
@@ -391,9 +391,9 @@
     "stars": 0,
     "forks": 1,
     "url": "https://github.com/nsheaps/.ai-agent-jack",
-    "pushed_at": "2026-12-26T23:00:46Z",
+    "pushed_at": "2026-12-28T01:44:36Z",
     "private": true,
-    "recent_commits": 44
+    "recent_commits": 41
   },
   {
     "name": "private-pages",
@@ -403,9 +403,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/private-pages",
-    "pushed_at": "2026-12-26T23:43:47Z",
+    "pushed_at": "2026-12-28T03:08:13Z",
     "private": false,
-    "recent_commits": 31
+    "recent_commits": 29
   },
   {
     "name": "claude-daemon-setup",
@@ -415,9 +415,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/claude-daemon-setup",
-    "pushed_at": "2026-12-26T23:12:21Z",
+    "pushed_at": "2026-12-28T04:08:55Z",
     "private": false,
-    "recent_commits": 29
+    "recent_commits": 27
   },
   {
     "name": "op-exec",
@@ -427,9 +427,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/op-exec",
-    "pushed_at": "2026-12-27T02:13:30Z",
+    "pushed_at": "2026-12-28T02:06:37Z",
     "private": false,
-    "recent_commits": 15
+    "recent_commits": 14
   },
   {
     "name": "homebrew-devsetup",
@@ -439,9 +439,9 @@
     "stars": 5,
     "forks": 1,
     "url": "https://github.com/nsheaps/homebrew-devsetup",
-    "pushed_at": "2026-12-26T18:30:35Z",
+    "pushed_at": "2026-12-27T22:51:37Z",
     "private": false,
-    "recent_commits": 81
+    "recent_commits": 76
   },
   {
     "name": "framework-touchpad-toggle",
@@ -451,9 +451,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/framework-touchpad-toggle",
-    "pushed_at": "2026-11-30T17:05:57Z",
+    "pushed_at": "2026-12-27T22:32:59Z",
     "private": false,
-    "recent_commits": 2
+    "recent_commits": 3
   },
   {
     "name": "claude-utils",
@@ -463,9 +463,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/claude-utils",
-    "pushed_at": "2026-12-27T01:43:28Z",
+    "pushed_at": "2026-12-28T03:06:06Z",
     "private": false,
-    "recent_commits": 50
+    "recent_commits": 51
   },
   {
     "name": "git-wt",
@@ -475,9 +475,9 @@
     "stars": 1,
     "forks": 0,
     "url": "https://github.com/nsheaps/git-wt",
-    "pushed_at": "2026-12-26T14:11:41Z",
+    "pushed_at": "2026-12-28T03:06:53Z",
     "private": false,
-    "recent_commits": 15
+    "recent_commits": 14
   },
   {
     "name": "govee-ble-plugs",
@@ -489,7 +489,7 @@
     "url": "https://github.com/nsheaps/govee-ble-plugs",
     "pushed_at": "2026-11-27T15:55:02Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "daemon-agent-template",
@@ -501,7 +501,7 @@
     "url": "https://github.com/nsheaps/daemon-agent-template",
     "pushed_at": "2026-11-27T15:55:12Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "aitkit",
@@ -513,7 +513,7 @@
     "url": "https://github.com/nsheaps/aitkit",
     "pushed_at": "2026-12-23T23:10:18Z",
     "private": true,
-    "recent_commits": 3
+    "recent_commits": 2
   },
   {
     "name": "cept",
@@ -523,9 +523,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/cept",
-    "pushed_at": "2026-12-26T02:37:47Z",
+    "pushed_at": "2026-12-27T23:14:49Z",
     "private": false,
-    "recent_commits": 1
+    "recent_commits": 0
   },
   {
     "name": "dotfiles",
@@ -537,7 +537,7 @@
     "url": "https://github.com/nsheaps/dotfiles",
     "pushed_at": "2026-12-27T05:14:38Z",
     "private": false,
-    "recent_commits": 12
+    "recent_commits": 11
   },
   {
     "name": ".github",
@@ -547,9 +547,9 @@
     "stars": 0,
     "forks": 0,
     "url": "https://github.com/nsheaps/.github",
-    "pushed_at": "2026-12-26T22:15:04Z",
+    "pushed_at": "2026-12-27T23:48:27Z",
     "private": true,
-    "recent_commits": 6
+    "recent_commits": 4
   },
   {
     "name": "ring-creator",
