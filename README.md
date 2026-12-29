@@ -74,16 +74,16 @@
 ### Recently Active
 
 <p align="center">
-  <a href="https://github.com/nsheaps/agent-jordan">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-jordan-dark.svg">
-          <img src="cards/agent-jordan-light.svg" alt="agent-jordan" width="400">
-        </picture>
-      </a>
   <a href="https://github.com/nsheaps/agent-workspace">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/agent-workspace-dark.svg">
           <img src="cards/agent-workspace-light.svg" alt="agent-workspace" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/agent-jordan">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/agent-jordan-dark.svg">
+          <img src="cards/agent-jordan-light.svg" alt="agent-jordan" width="400">
         </picture>
       </a>
   <a href="https://github.com/nsheaps/homebrew-devsetup">
@@ -92,22 +92,16 @@
           <img src="cards/homebrew-devsetup-light.svg" alt="homebrew-devsetup" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/claude-utils">
+  <a href="https://github.com/nsheaps/iac">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/claude-utils-dark.svg">
-          <img src="cards/claude-utils-light.svg" alt="claude-utils" width="400">
+          <source media="(prefers-color-scheme: dark)" srcset="cards/iac-dark.svg">
+          <img src="cards/iac-light.svg" alt="iac" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/VoxAgent">
+  <a href="https://github.com/nsheaps/ai-mktpl">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/VoxAgent-dark.svg">
-          <img src="cards/VoxAgent-light.svg" alt="VoxAgent" width="400">
-        </picture>
-      </a>
-  <a href="https://github.com/nsheaps/qontacts">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/qontacts-dark.svg">
-          <img src="cards/qontacts-light.svg" alt="qontacts" width="400">
+          <source media="(prefers-color-scheme: dark)" srcset="cards/ai-mktpl-dark.svg">
+          <img src="cards/ai-mktpl-light.svg" alt="ai-mktpl" width="400">
         </picture>
       </a>
   <a href="https://github.com/nsheaps/agents">
@@ -116,10 +110,16 @@
           <img src="cards/agents-light.svg" alt="agents" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/iac">
+  <a href="https://github.com/nsheaps/claude-utils">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/iac-dark.svg">
-          <img src="cards/iac-light.svg" alt="iac" width="400">
+          <source media="(prefers-color-scheme: dark)" srcset="cards/claude-utils-dark.svg">
+          <img src="cards/claude-utils-light.svg" alt="claude-utils" width="400">
+        </picture>
+      </a>
+  <a href="https://github.com/nsheaps/qontacts">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/qontacts-dark.svg">
+          <img src="cards/qontacts-light.svg" alt="qontacts" width="400">
         </picture>
       </a>
   <a href="https://github.com/nsheaps/renovate-config">
@@ -272,6 +272,12 @@
           <img src="cards/design-system-light.svg" alt="design-system" width="400">
         </picture>
       </a>
+  <a href="https://github.com/nsheaps/claude-daemon-setup">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="cards/claude-daemon-setup-dark.svg">
+          <img src="cards/claude-daemon-setup-light.svg" alt="claude-daemon-setup" width="400">
+        </picture>
+      </a>
   <a href="https://github.com/nsheaps/agent-workspace">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/agent-workspace-dark.svg">
@@ -374,12 +380,6 @@
           <img src="cards/brew-meta-formula-light.svg" alt="brew-meta-formula" width="400">
         </picture>
       </a>
-  <a href="https://github.com/nsheaps/claude-daemon-setup">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/claude-daemon-setup-dark.svg">
-          <img src="cards/claude-daemon-setup-light.svg" alt="claude-daemon-setup" width="400">
-        </picture>
-      </a>
   <a href="https://github.com/nsheaps/framework-touchpad-toggle">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/framework-touchpad-toggle-dark.svg">
@@ -402,12 +402,6 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="cards/rise-to-power-dark.svg">
           <img src="cards/rise-to-power-light.svg" alt="rise-to-power" width="400">
-        </picture>
-      </a>
-  <a href="https://github.com/nsheaps/aiMark">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="cards/aiMark-dark.svg">
-          <img src="cards/aiMark-light.svg" alt="aiMark" width="400">
         </picture>
       </a>
 </p>
